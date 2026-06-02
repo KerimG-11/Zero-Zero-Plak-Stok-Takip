@@ -1,0 +1,13 @@
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\bin\Debug\Gorsel_Programlama_Proje.exe.config
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\bin\Debug\Gorsel_Programlama_Proje.exe
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\bin\Debug\Gorsel_Programlama_Proje.pdb
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.csproj.AssemblyReference.cache
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.Form1.resources
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.Properties.Resources.resources
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.csproj.GenerateResource.cache
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.csproj.CoreCompileInputs.cache
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.exe
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.pdb
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.exe.config
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.Form2.resources
+C:\Users\kerim\source\repos\Gorsel_Programlama_Proje\obj\Debug\Gorsel_Programlama_Proje.Form3.resources
